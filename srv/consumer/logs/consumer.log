@@ -1,0 +1,320 @@
+2026/03/17 23:27:22 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/17 23:27:24 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 23:27:24 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/17 23:27:24 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/17 23:27:24 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/17 23:27:24 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/17 23:27:24 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/17 23:27:24 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 23:27:26 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 23:27:26 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/17 23:27:26 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/17 23:27:26 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/17 23:27:26 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/17 23:27:26 main.go:17: [Consumer] 订单消费者启动...
+2026/03/18 08:32:54 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 08:32:58 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 08:32:58 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 08:32:58 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 08:32:58 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 08:32:58 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=1, Consumers=0
+2026/03/18 08:32:58 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 08:32:58 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 08:33:00 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 08:33:00 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 08:33:01 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 08:33:01 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 08:33:01 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=1, Consumers=0
+2026/03/18 08:33:01 main.go:15: [消费者] 启动...
+2026/03/18 08:33:01 main.go:21: [收到] 订单号: 784e0f01-6765-42
+2026/03/18 08:33:01 main.go:25: [失败] 订单不存在: 784e0f01-6765-42
+2026/03/18 08:37:45 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 08:37:48 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 08:37:48 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 08:37:48 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 08:37:48 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 08:37:48 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 08:37:48 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 08:37:48 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 08:37:50 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 08:37:50 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 08:37:50 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 08:37:50 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 08:37:50 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 08:37:50 main.go:15: [消费者] 启动...
+2026/03/18 08:45:58 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 08:46:08 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 08:46:18 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 08:46:28 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 08:46:38 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 08:46:48 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 08:46:58 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 08:47:08 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 08:47:18 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 08:54:48 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 08:54:50 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 08:54:50 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 08:54:50 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 08:54:50 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 08:54:50 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 08:54:51 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 08:54:51 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 08:54:52 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 08:54:52 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 08:54:52 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 08:54:52 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 08:54:52 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 08:54:52 main.go:15: [消费者] 启动...
+2026/03/18 09:21:30 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 09:21:32 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 09:21:32 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 09:21:32 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 09:21:32 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 09:21:32 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 09:21:32 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 09:21:33 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 09:21:34 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 09:21:34 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 09:21:34 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 09:21:34 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 09:21:34 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 09:21:34 main.go:15: [消费者] 启动...
+2026/03/18 10:37:18 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 10:37:20 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:37:20 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 10:37:20 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 10:37:20 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 10:37:20 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=6, Consumers=0
+2026/03/18 10:37:20 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 10:37:20 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:37:22 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:37:22 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 10:37:22 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 10:37:22 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 10:37:22 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=6, Consumers=0
+2026/03/18 10:37:22 main.go:15: [消费者] 启动...
+2026/03/18 10:37:22 main.go:21: [收到] 订单号: 74c7b8ad-ff2c-41
+2026/03/18 10:37:23 main.go:50: [成功] 订单: 74c7b8ad-ff2c-41
+2026/03/18 10:37:23 main.go:21: [收到] 订单号: 4b513d0f-7237-41
+2026/03/18 10:37:23 main.go:50: [成功] 订单: 4b513d0f-7237-41
+2026/03/18 10:37:23 main.go:21: [收到] 订单号: 79ab2adb-b99b-42
+2026/03/18 10:37:24 main.go:50: [成功] 订单: 79ab2adb-b99b-42
+2026/03/18 10:37:24 main.go:21: [收到] 订单号: 442f2a21-13af-40
+2026/03/18 10:37:24 main.go:50: [成功] 订单: 442f2a21-13af-40
+2026/03/18 10:37:24 main.go:21: [收到] 订单号: c0596ad3-32b0-42
+2026/03/18 10:37:24 main.go:50: [成功] 订单: c0596ad3-32b0-42
+2026/03/18 10:37:24 main.go:21: [收到] 订单号: d2b7eed5-e365-41
+2026/03/18 10:37:25 main.go:50: [成功] 订单: d2b7eed5-e365-41
+2026/03/18 10:38:03 main.go:21: [收到] 订单号: 952b032d-aac5-4c
+2026/03/18 10:38:03 main.go:50: [成功] 订单: 952b032d-aac5-4c
+2026/03/18 10:41:20 main.go:21: [收到] 订单号: 25b3df9e-6e81-43
+2026/03/18 10:41:21 main.go:50: [成功] 订单: 25b3df9e-6e81-43
+2026/03/18 10:52:21 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:52:31 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:52:41 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:52:51 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:53:01 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:54:24 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 10:54:26 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:54:26 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 10:54:26 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 10:54:27 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 10:54:27 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=1
+2026/03/18 10:54:27 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 10:54:27 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:54:28 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:54:28 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 10:54:29 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 10:54:29 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 10:54:29 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=1
+2026/03/18 10:54:29 main.go:15: [消费者] 启动...
+2026/03/18 10:56:30 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 10:56:32 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:56:32 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 10:56:32 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 10:56:32 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 10:56:32 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 10:56:32 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 10:56:32 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:56:34 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:56:34 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 10:56:34 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 10:56:34 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 10:56:34 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 10:56:34 main.go:15: [消费者] 启动...
+2026/03/18 10:56:37 main.go:21: [收到] 订单号: 435a943f-045a-48
+2026/03/18 10:56:38 main.go:50: [成功] 订单: 435a943f-045a-48
+2026/03/18 11:01:42 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 11:01:45 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:01:45 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:01:45 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:01:45 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:01:45 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=1, Consumers=0
+2026/03/18 11:01:45 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 11:01:45 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:01:46 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:01:46 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:01:47 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:01:47 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:01:47 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=1, Consumers=0
+2026/03/18 11:01:47 main.go:15: [消费者] 启动...
+2026/03/18 11:01:47 main.go:21: [收到] 订单号: 32bc146f-15c6-40
+2026/03/18 11:01:48 main.go:50: [成功] 订单: 32bc146f-15c6-40
+2026/03/18 11:03:02 main.go:21: [收到] 订单号: 646f7473-a7bc-4d
+2026/03/18 11:03:03 main.go:50: [成功] 订单: 646f7473-a7bc-4d
+2026/03/18 11:03:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:03:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:04:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:04:09 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/18 11:17:21 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 11:17:23 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:17:23 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:17:23 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:17:23 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:17:23 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 11:17:24 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 11:17:24 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:17:25 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:17:25 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:17:25 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:17:25 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:17:25 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 11:17:25 main.go:15: [消费者] 启动...
+2026/03/18 11:18:18 main.go:21: [收到] 订单号: 9fbdcd4f-83fb-46
+2026/03/18 11:18:19 main.go:50: [成功] 订单: 9fbdcd4f-83fb-46
+2026/03/18 11:21:26 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 11:21:28 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:21:28 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:21:28 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:21:28 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:21:28 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=3, Consumers=0
+2026/03/18 11:21:29 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 11:21:29 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:21:30 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:21:30 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:21:30 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:21:31 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:21:31 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=3, Consumers=0
+2026/03/18 11:21:31 main.go:15: [消费者] 启动...
+2026/03/18 11:21:31 main.go:21: [收到] 订单号: a67074c3-a7b0-4a
+2026/03/18 11:21:31 main.go:50: [成功] 订单: a67074c3-a7b0-4a
+2026/03/18 11:21:31 main.go:21: [收到] 订单号: a67074c3-a7b0-4a
+2026/03/18 11:21:32 main.go:50: [成功] 订单: a67074c3-a7b0-4a
+2026/03/18 11:21:32 main.go:21: [收到] 订单号: 36025187-f81f-44
+2026/03/18 11:21:32 main.go:50: [成功] 订单: 36025187-f81f-44
+2026/03/18 11:21:49 main.go:21: [收到] 订单号: 0da70ade-2a1a-45
+2026/03/18 11:21:50 main.go:50: [成功] 订单: 0da70ade-2a1a-45
+2026/03/18 11:21:56 main.go:21: [收到] 订单号: f4132350-675c-46
+2026/03/18 11:21:56 main.go:50: [成功] 订单: f4132350-675c-46
+2026/03/18 11:23:10 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 11:23:12 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:23:12 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:23:13 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:23:13 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:23:13 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 11:23:13 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 11:23:13 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:23:15 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:23:15 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:23:15 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:23:15 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:23:15 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 11:23:15 main.go:15: [消费者] 启动...
+2026/03/18 11:24:11 main.go:21: [收到] 订单号: 868c488a-0862-4e
+2026/03/18 11:24:11 main.go:50: [成功] 订单: 868c488a-0862-4e
+2026/03/18 11:30:21 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 11:30:23 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:30:23 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:30:23 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:30:23 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:30:23 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 11:30:23 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 11:30:23 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:30:25 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:30:25 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:30:25 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:30:25 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:30:25 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 11:30:25 main.go:17: [消费者] 启动...
+2026/03/18 11:31:53 main.go:23: [收到] 订单号: 9157a7d5-b9a1-4b
+2026/03/18 11:31:53 main.go:63: [成功] 订单: 9157a7d5-b9a1-4b
+2026/03/18 11:46:25 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 11:46:27 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:46:27 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:46:28 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:46:28 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:46:28 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=1, Consumers=0
+2026/03/18 11:46:28 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 11:46:28 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:46:30 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:46:30 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:46:30 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:46:30 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:46:30 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=1, Consumers=0
+2026/03/18 11:46:30 main.go:17: [消费者] 启动...
+2026/03/18 11:46:30 main.go:23: [收到] 订单号: ae3e92ed-7a8f-4f
+2026/03/18 11:46:30 main.go:63: [成功] 订单: ae3e92ed-7a8f-4f
+2026/03/18 11:47:32 main.go:23: [收到] 订单号: 4b459a14-c449-4a
+2026/03/18 11:47:32 main.go:63: [成功] 订单: 4b459a14-c449-4a
+2026/03/18 11:52:35 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/18 11:52:38 loginit.go:36: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 11:52:40 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:52:40 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:52:40 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:52:40 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:52:40 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 11:52:40 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 11:52:40 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:52:42 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:52:42 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:52:42 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:52:42 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:52:42 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 11:52:42 main.go:18: [消费者] 启动...
+2026/03/18 13:02:09 loginit.go:36: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 13:02:11 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 13:02:11 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 13:02:11 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 13:02:11 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 13:02:11 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 13:02:11 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 13:02:11 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 13:02:13 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 13:02:13 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 13:02:14 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 13:02:14 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 13:02:14 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 13:02:14 main.go:18: [消费者] 启动...
+2026/03/18 13:08:12 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 13:08:15 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/18 13:08:18 loginit.go:36: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 13:08:20 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 13:08:20 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 13:08:21 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 13:08:21 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 13:08:21 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 13:08:21 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 13:08:21 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 13:08:23 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 13:08:23 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 13:08:23 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 13:08:23 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 13:08:23 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 13:08:23 main.go:18: [消费者] 启动...
+2026/03/18 13:09:11 main.go:24: [收到] 订单号: 97f560a0-2d69-4f
+2026/03/18 13:09:12 main.go:64: [成功] 订单: 97f560a0-2d69-4f
+2026/03/18 13:18:04 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/18 13:18:07 loginit.go:36: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 13:18:09 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 13:18:09 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 13:18:09 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 13:18:09 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 13:18:09 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 13:18:09 configinit.go:22: [ConfigInit] ✅ 配置加载成功
+2026/03/18 13:18:09 configinit.go:23: [ConfigInit] RabbitMQ: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 13:18:11 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 13:18:11 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 13:18:11 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 13:18:11 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 13:18:11 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 13:18:11 main.go:18: [消费者] 启动...

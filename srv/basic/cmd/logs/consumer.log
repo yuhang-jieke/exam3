@@ -1,0 +1,1018 @@
+2026/03/17 20:17:07 loginit.go:33: 日志系统初始化成功
+2026/03/17 20:17:10 consumerinit.go:52: [INFO] 订单消费者启动，开始监听 order_queue...
+2026/03/17 20:17:10 main.go:38: server listening at [::]:8081
+2026/03/17 20:24:53 loginit.go:33: 日志系统初始化成功
+2026/03/17 20:24:55 consumerinit.go:52: [INFO] 订单消费者启动，开始监听 order_queue...
+2026/03/17 20:24:55 main.go:38: server listening at [::]:8081
+2026/03/17 20:27:12 loginit.go:33: 日志系统初始化成功
+2026/03/17 20:27:15 consumerinit.go:52: [INFO] 订单消费者启动，开始监听 order_queue...
+2026/03/17 20:27:15 main.go:38: server listening at [::]:8081
+2026/03/17 20:27:19 upload.go:27: [AliPay] 创建支付请求：订单号=00a2ee0d-137f-46, 金额=14.46
+2026/03/17 20:27:19 upload.go:37: [AliPay] 支付URL生成成功
+2026/03/17 20:27:20 consumerinit.go:64: ========================================
+2026/03/17 20:27:20 consumerinit.go:65: [2026-03-17 20:27:20] 收到订单消息
+2026/03/17 20:27:20 consumerinit.go:66:   消息内容: {"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"OrderCode":"00a2ee0d-137f-46","GoodsId":1,"Num":2,"Price":14.46}
+2026/03/17 20:27:20 consumerinit.go:67:   MessageId: 
+2026/03/17 20:27:20 consumerinit.go:68:   ContentType: application/json
+2026/03/17 20:27:20 consumerinit.go:69:   Timestamp: 2026-03-17 20:27:19 +0800 CST
+2026/03/17 20:27:20 consumerinit.go:70:   Exchange: 
+2026/03/17 20:27:20 consumerinit.go:71:   RoutingKey: order_queue
+2026/03/17 20:27:20 consumerinit.go:72: ========================================
+2026/03/17 20:33:51 loginit.go:33: 日志系统初始化成功
+2026/03/17 20:33:54 consumerinit.go:52: [INFO] 订单消费者启动，开始监听 order_queue...
+2026/03/17 20:33:54 main.go:38: server listening at [::]:8081
+2026/03/17 20:33:59 upload.go:27: [AliPay] 创建支付请求：订单号=94db95c7-878b-4d, 金额=14.46
+2026/03/17 20:33:59 upload.go:37: [AliPay] 支付URL生成成功
+2026/03/17 20:33:59 consumerinit.go:64: ========================================
+2026/03/17 20:33:59 consumerinit.go:65: [2026-03-17 20:33:59] 收到订单消息
+2026/03/17 20:33:59 consumerinit.go:66:   消息内容: {"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"OrderCode":"94db95c7-878b-4d","GoodsId":1,"Num":2,"Price":14.46}
+2026/03/17 20:33:59 consumerinit.go:67:   MessageId: 
+2026/03/17 20:33:59 consumerinit.go:68:   ContentType: application/json
+2026/03/17 20:33:59 consumerinit.go:69:   Timestamp: 2026-03-17 20:33:59 +0800 CST
+2026/03/17 20:33:59 consumerinit.go:70:   Exchange: 
+2026/03/17 20:33:59 consumerinit.go:71:   RoutingKey: order_queue
+2026/03/17 20:33:59 consumerinit.go:72: ========================================
+2026/03/17 20:48:06 loginit.go:33: 日志系统初始化成功
+2026/03/17 20:48:09 consumerinit.go:51: [INFO] 订单消费者启动，开始监听 order_queue...
+2026/03/17 20:48:09 main.go:38: server listening at [::]:8081
+2026/03/17 20:48:09 order_consumer.go:77: [OrderConsumer] 开始监听队列: order_queue
+2026/03/17 20:48:15 upload.go:27: [AliPay] 创建支付请求：订单号=9180f694-b6e8-46, 金额=14.46
+2026/03/17 20:48:15 upload.go:37: [AliPay] 支付URL生成成功
+2026/03/17 20:48:15 order_consumer.go:95: [OrderConsumer] 收到订单消息: {"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"order_code":"9180f694-b6e8-46","goods_id":1,"num":2,"price":14.46}
+2026/03/17 20:48:15 order_consumer.go:114: [OrderConsumer] 订单已暂存，等待支付完成: OrderCode=9180f694-b6e8-46
+2026/03/17 20:48:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:48:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:48:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:48:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:48:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:49:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:49:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:49:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:49:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:49:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:49:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:50:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:50:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:50:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:50:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:50:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:50:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:51:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:51:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:51:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:51:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:51:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:51:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:52:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:52:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:52:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:52:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:52:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:52:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:53:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:53:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:53:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:53:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:53:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:53:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:54:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:54:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:54:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 20:54:31 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/17 20:54:34 loginit.go:33: 日志系统初始化成功
+2026/03/17 20:54:37 consumerinit.go:20: [INFO] 开始初始化订单消费者...
+2026/03/17 20:54:37 consumerinit.go:67: [INFO] 订单消费者初始化完成
+2026/03/17 20:54:37 consumerinit.go:61: [INFO] 订单消费者启动，开始监听 order_queue...
+2026/03/17 20:54:37 main.go:38: server listening at [::]:8081
+2026/03/17 20:54:37 order_consumer.go:77: [OrderConsumer] 开始监听队列: order_queue
+2026/03/17 20:54:45 server.go:80: [OrderAdd] 订单消息已发送到队列: OrderCode=55eec8aa-75da-4e, GoodsId=1, Num=2, Price=14.46
+2026/03/17 20:54:45 upload.go:27: [AliPay] 创建支付请求：订单号=55eec8aa-75da-4e, 金额=14.46
+2026/03/17 20:54:45 upload.go:37: [AliPay] 支付URL生成成功
+2026/03/17 20:54:45 order_consumer.go:95: [OrderConsumer] 收到订单消息: {"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"order_code":"55eec8aa-75da-4e","goods_id":1,"num":2,"price":14.46}
+2026/03/17 20:54:45 order_consumer.go:114: [OrderConsumer] 订单已暂存，等待支付完成: OrderCode=55eec8aa-75da-4e
+2026/03/17 20:57:32 loginit.go:33: 日志系统初始化成功
+2026/03/17 20:57:34 consumerinit.go:20: [INFO] 开始初始化订单消费者...
+2026/03/17 20:57:34 consumerinit.go:67: [INFO] 订单消费者初始化完成
+2026/03/17 20:57:34 consumerinit.go:61: [INFO] 订单消费者启动，开始监听 order_queue...
+2026/03/17 20:57:34 main.go:38: server listening at [::]:8081
+2026/03/17 20:57:34 order_consumer.go:77: [OrderConsumer] 开始监听队列: order_queue
+2026/03/17 20:57:39 server.go:80: [OrderAdd] 订单消息已发送到队列: OrderCode=96a2f079-fa00-43, GoodsId=1, Num=2, Price=14.46
+2026/03/17 20:57:39 upload.go:27: [AliPay] 创建支付请求：订单号=96a2f079-fa00-43, 金额=14.46
+2026/03/17 20:57:39 upload.go:37: [AliPay] 支付URL生成成功
+2026/03/17 20:59:12 loginit.go:33: 日志系统初始化成功
+2026/03/17 20:59:15 consumerinit.go:20: [INFO] 开始初始化订单消费者...
+2026/03/17 20:59:15 consumerinit.go:67: [INFO] 订单消费者初始化完成
+2026/03/17 20:59:15 consumerinit.go:61: [INFO] 订单消费者启动，开始监听 order_queue...
+2026/03/17 20:59:15 main.go:38: server listening at [::]:8081
+2026/03/17 20:59:15 order_consumer.go:77: [OrderConsumer] 开始监听队列: order_queue
+2026/03/17 20:59:19 server.go:80: [OrderAdd] 订单消息已发送到队列: OrderCode=1a4e28a0-6774-4f, GoodsId=1, Num=2, Price=14.46
+2026/03/17 20:59:19 upload.go:27: [AliPay] 创建支付请求：订单号=1a4e28a0-6774-4f, 金额=14.46
+2026/03/17 20:59:19 upload.go:37: [AliPay] 支付URL生成成功
+2026/03/17 21:47:55 consumerinit.go:63: [ERROR] 订单消费者停止: delivery channel closed
+2026/03/17 21:47:55 consulinit.go:102: Consul TTL健康检查失败: Put "http://115.190.57.118:8500/v1/agent/check/update/service:user-service": dial tcp 115.190.57.118:8500: connectex: A socket operation was attempted to an unreachable network.
+2026/03/17 21:47:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 21:48:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 21:48:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 21:48:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 21:48:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 21:48:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 21:48:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 21:49:00 server.go:76: [OrderAdd] 发送消息失败: Exception (504) Reason: "channel/connection is not open"
+2026/03/17 21:49:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 21:49:06 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/17 21:49:09 loginit.go:33: 日志系统初始化成功
+2026/03/17 21:49:12 consumerinit.go:20: [INFO] 开始初始化订单消费者...
+2026/03/17 21:49:13 consumerinit.go:67: [INFO] 订单消费者初始化完成
+2026/03/17 21:49:13 consumerinit.go:61: [INFO] 订单消费者启动，开始监听 order_queue...
+2026/03/17 21:49:13 main.go:38: server listening at [::]:8081
+2026/03/17 21:49:13 order_consumer.go:77: [OrderConsumer] 开始监听队列: order_queue
+2026/03/17 21:49:19 server.go:80: [OrderAdd] 订单消息已发送到队列: OrderCode=6da3c43d-7c65-49, GoodsId=1, Num=2, Price=14.46
+2026/03/17 21:49:19 upload.go:27: [AliPay] 创建支付请求：订单号=6da3c43d-7c65-49, 金额=14.46
+2026/03/17 21:49:19 upload.go:37: [AliPay] 支付URL生成成功
+2026/03/17 21:53:30 loginit.go:33: 日志系统初始化成功
+2026/03/17 21:53:33 consumerinit.go:20: [INFO] 开始初始化订单消费者...
+2026/03/17 21:53:33 consumerinit.go:57: [INFO] 订单队列 order_queue 已声明
+2026/03/17 21:53:33 consumerinit.go:78: [INFO] 订单消费者初始化完成
+2026/03/17 21:53:33 consumerinit.go:72: [INFO] 订单消费者启动，开始监听 order_queue...
+2026/03/17 21:53:33 main.go:38: server listening at [::]:8081
+2026/03/17 21:53:33 order_consumer.go:77: [OrderConsumer] 开始监听队列: order_queue
+2026/03/17 22:01:55 loginit.go:33: 日志系统初始化成功
+2026/03/17 22:01:58 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 22:01:58 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/17 22:01:58 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/17 22:01:58 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/17 22:01:58 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/17 22:01:58 consumerinit.go:20: [OrderConsumerInit] ========== 开始初始化订单消费者 ==========
+2026/03/17 22:01:58 consumerinit.go:27: [OrderConsumerInit] ✅ RabbitMQ连接已就绪
+2026/03/17 22:01:58 consumerinit.go:34: [OrderConsumerInit] ✅ Redis连接已就绪
+2026/03/17 22:01:58 consumerinit.go:41: [OrderConsumerInit] ✅ 数据库连接已就绪
+2026/03/17 22:01:58 consumerinit.go:50: [OrderConsumerInit] ✅ 消费者创建成功
+2026/03/17 22:01:58 consumerinit.go:61: [OrderConsumerInit] ✅ 订单队列 order_queue 已声明
+2026/03/17 22:01:58 consumerinit.go:66: [OrderConsumerInit] ✅ 订单消费者创建成功
+2026/03/17 22:01:58 consumerinit.go:71: [OrderConsumerInit] ✅ 支付回调处理器创建成功
+2026/03/17 22:01:58 consumerinit.go:84: [OrderConsumerInit] ========== 订单消费者初始化完成 ==========
+2026/03/17 22:01:58 consumerinit.go:78: [OrderConsumerInit] 🚀 订单消费者启动，开始监听 order_queue...
+2026/03/17 22:01:58 main.go:38: server listening at [::]:8081
+2026/03/17 22:01:58 order_consumer.go:77: [OrderConsumer] 开始监听队列: order_queue
+2026/03/17 22:03:48 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/17 22:03:51 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 22:03:51 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/17 22:03:51 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/17 22:03:51 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/17 22:03:51 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/17 22:03:51 consumerinit.go:20: [OrderConsumerInit] ========== 开始初始化订单消费者 ==========
+2026/03/17 22:03:51 consumerinit.go:27: [OrderConsumerInit] ✅ RabbitMQ连接已就绪
+2026/03/17 22:03:51 consumerinit.go:34: [OrderConsumerInit] ✅ Redis连接已就绪
+2026/03/17 22:03:51 consumerinit.go:41: [OrderConsumerInit] ✅ 数据库连接已就绪
+2026/03/17 22:03:51 consumerinit.go:50: [OrderConsumerInit] ✅ 消费者创建成功
+2026/03/17 22:03:51 consumerinit.go:61: [OrderConsumerInit] ✅ 订单队列 order_queue 已声明
+2026/03/17 22:03:51 consumerinit.go:66: [OrderConsumerInit] ✅ 订单消费者创建成功
+2026/03/17 22:03:51 consumerinit.go:71: [OrderConsumerInit] ✅ 支付回调处理器创建成功
+2026/03/17 22:03:51 consumerinit.go:84: [OrderConsumerInit] ========== 订单消费者初始化完成 ==========
+2026/03/17 22:03:51 consumerinit.go:78: [OrderConsumerInit] 🚀 订单消费者启动，开始监听 order_queue...
+2026/03/17 22:03:51 main.go:38: server listening at [::]:8081
+2026/03/17 22:03:51 order_consumer.go:77: [OrderConsumer] 开始监听队列: order_queue
+2026/03/17 22:04:27 server.go:38: [OrderAdd] 开始处理订单请求...
+2026/03/17 22:04:27 server.go:48: [OrderAdd] 生成订单号: f5280b10-7c4d-4a
+2026/03/17 22:04:27 server.go:64: [OrderAdd] 订单JSON: {"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"order_code":"f5280b10-7c4d-4a","goods_id":1,"num":2,"price":14.46}
+2026/03/17 22:04:27 server.go:72: [OrderAdd] RabbitMQ通道已就绪，准备发送消息...
+2026/03/17 22:04:27 server.go:92: [OrderAdd] ✅ 订单消息已发送到队列: OrderCode=f5280b10-7c4d-4a, GoodsId=1, Num=2, Price=14.46
+2026/03/17 22:04:27 upload.go:27: [AliPay] 创建支付请求：订单号=f5280b10-7c4d-4a, 金额=14.46
+2026/03/17 22:04:27 upload.go:37: [AliPay] 支付URL生成成功
+2026/03/17 22:04:27 order_consumer.go:95: [OrderConsumer] ========== 收到订单消息 ==========
+2026/03/17 22:04:27 order_consumer.go:96: [OrderConsumer] 消息内容: {"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"order_code":"f5280b10-7c4d-4a","goods_id":1,"num":2,"price":14.46}
+2026/03/17 22:04:27 order_consumer.go:97: [OrderConsumer] MessageId: 
+2026/03/17 22:04:27 order_consumer.go:98: [OrderConsumer] RoutingKey: order_queue
+2026/03/17 22:04:27 order_consumer.go:99: [OrderConsumer] Exchange: 
+2026/03/17 22:04:27 order_consumer.go:107: [OrderConsumer] 解析成功: OrderCode=f5280b10-7c4d-4a, GoodsId=1, Num=2, Price=14.46
+2026/03/17 22:04:27 order_consumer.go:120: [OrderConsumer] ✅ 订单已暂存到Redis: Key=order:pending:f5280b10-7c4d-4a
+2026/03/17 22:04:27 order_consumer.go:121: [OrderConsumer] ========== 等待支付完成 ==========
+2026/03/17 22:12:07 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/17 22:12:10 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 22:12:10 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/17 22:12:10 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/17 22:12:10 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/17 22:12:10 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/17 22:12:10 main.go:38: server listening at [::]:8081
+2026/03/17 22:12:18 server.go:38: [OrderAdd] 开始处理订单请求...
+2026/03/17 22:12:18 server.go:48: [OrderAdd] 生成订单号: f518a5f6-bfd4-48
+2026/03/17 22:12:18 server.go:64: [OrderAdd] 订单JSON: {"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"order_code":"f518a5f6-bfd4-48","goods_id":1,"num":2,"price":14.46}
+2026/03/17 22:12:18 server.go:72: [OrderAdd] RabbitMQ通道已就绪，准备发送消息...
+2026/03/17 22:12:18 server.go:92: [OrderAdd] ✅ 订单消息已发送到队列: OrderCode=f518a5f6-bfd4-48, GoodsId=1, Num=2, Price=14.46
+2026/03/17 22:12:18 upload.go:27: [AliPay] 创建支付请求：订单号=f518a5f6-bfd4-48, 金额=14.46
+2026/03/17 22:12:18 upload.go:37: [AliPay] 支付URL生成成功
+2026/03/17 22:21:20 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/17 22:21:22 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 22:21:22 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/17 22:21:22 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/17 22:21:23 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/17 22:21:23 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=1, Consumers=0
+2026/03/17 22:21:23 main.go:38: server listening at [::]:8081
+2026/03/17 22:22:58 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/17 22:23:00 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 22:23:00 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/17 22:23:01 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/17 22:23:01 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/17 22:23:01 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=1, Consumers=0
+2026/03/17 22:23:01 main.go:38: server listening at [::]:8081
+2026/03/17 22:26:16 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/17 22:26:18 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 22:26:18 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/17 22:26:18 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/17 22:26:18 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/17 22:26:18 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/17 22:26:18 main.go:38: server listening at [::]:8081
+2026/03/17 22:26:41 server.go:38: [OrderAdd] 开始处理订单请求...
+2026/03/17 22:26:41 server.go:48: [OrderAdd] 生成订单号: fc4da58f-4bcc-46
+2026/03/17 22:26:41 server.go:64: [OrderAdd] 订单JSON: {"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"order_code":"fc4da58f-4bcc-46","goods_id":1,"num":2,"price":14.46}
+2026/03/17 22:26:41 server.go:72: [OrderAdd] RabbitMQ通道已就绪，准备发送消息...
+2026/03/17 22:26:41 server.go:92: [OrderAdd] ✅ 订单消息已发送到队列: OrderCode=fc4da58f-4bcc-46, GoodsId=1, Num=2, Price=14.46
+2026/03/17 22:26:41 upload.go:27: [AliPay] 创建支付请求：订单号=fc4da58f-4bcc-46, 金额=14.46
+2026/03/17 22:26:41 upload.go:37: [AliPay] 支付URL生成成功
+2026/03/17 22:39:56 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/17 22:39:58 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 22:39:58 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/17 22:39:58 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/17 22:39:59 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/17 22:39:59 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=1
+2026/03/17 22:39:59 main.go:64: [HTTP] 支付回调服务启动: http://0.0.0.0:8080
+2026/03/17 22:39:59 main.go:65: [HTTP] NotifyURL: /notify/pay
+2026/03/17 22:39:59 main.go:66: [HTTP] ReturnURL: /callback
+2026/03/17 22:39:59 main.go:46: server listening at [::]:8081
+2026/03/17 22:40:17 server.go:38: [OrderAdd] 开始处理订单请求...
+2026/03/17 22:40:17 server.go:48: [OrderAdd] 生成订单号: f4a76620-6d63-4d
+2026/03/17 22:40:17 server.go:64: [OrderAdd] 订单JSON: {"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"order_code":"f4a76620-6d63-4d","goods_id":1,"num":2,"price":14.46}
+2026/03/17 22:40:17 server.go:72: [OrderAdd] RabbitMQ通道已就绪，准备发送消息...
+2026/03/17 22:40:17 server.go:92: [OrderAdd] ✅ 订单消息已发送到队列: OrderCode=f4a76620-6d63-4d, GoodsId=1, Num=2, Price=14.46
+2026/03/17 22:40:17 upload.go:27: [AliPay] 创建支付请求：订单号=f4a76620-6d63-4d, 金额=14.46
+2026/03/17 22:40:17 upload.go:37: [AliPay] 支付URL生成成功
+2026/03/17 22:51:01 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/17 22:51:04 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 22:51:04 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/17 22:51:04 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/17 22:51:04 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/17 22:51:04 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=1
+2026/03/17 22:51:04 main.go:64: [HTTP] 支付回调服务启动: http://0.0.0.0:8080
+2026/03/17 22:51:04 main.go:65: [HTTP] NotifyURL: /notify/pay
+2026/03/17 22:51:04 main.go:66: [HTTP] ReturnURL: /callback
+2026/03/17 22:51:04 main.go:46: server listening at [::]:8081
+2026/03/17 22:56:15 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/17 22:56:17 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 22:56:17 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/17 22:56:17 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/17 22:56:17 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/17 22:56:17 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=1
+2026/03/17 22:56:18 main.go:64: [HTTP] 支付回调服务启动: http://0.0.0.0:8080
+2026/03/17 22:56:18 main.go:65: [HTTP] NotifyURL: /notify/pay
+2026/03/17 22:56:18 main.go:66: [HTTP] ReturnURL: /callback
+2026/03/17 22:56:18 main.go:46: server listening at [::]:8081
+2026/03/17 22:56:38 server.go:38: [OrderAdd] 开始处理订单请求...
+2026/03/17 22:56:38 server.go:48: [OrderAdd] 生成订单号: dc2c9281-c2ec-4b
+2026/03/17 22:56:38 server.go:64: [OrderAdd] 订单JSON: {"ID":0,"CreatedAt":"0001-01-01T00:00:00Z","UpdatedAt":"0001-01-01T00:00:00Z","DeletedAt":null,"order_code":"dc2c9281-c2ec-4b","goods_id":1,"num":2,"price":14.46}
+2026/03/17 22:56:38 server.go:72: [OrderAdd] RabbitMQ通道已就绪，准备发送消息...
+2026/03/17 22:56:38 server.go:92: [OrderAdd] ✅ 订单消息已发送到队列: OrderCode=dc2c9281-c2ec-4b, GoodsId=1, Num=2, Price=14.46
+2026/03/17 22:56:38 upload.go:27: [AliPay] 创建支付请求：订单号=dc2c9281-c2ec-4b, 金额=14.46
+2026/03/17 22:56:38 upload.go:37: [AliPay] 支付URL生成成功
+2026/03/17 23:17:35 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/17 23:17:38 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 23:17:38 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/17 23:17:38 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/17 23:17:38 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/17 23:17:38 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/17 23:17:38 main.go:37: server listening at [::]:8081
+2026/03/17 23:17:47 server.go:37: [OrderAdd] 开始处理订单请求...
+2026/03/17 23:17:48 server.go:47: [OrderAdd] 生成订单号: 3c146567-9f7e-40
+2026/03/17 23:17:48 alipay.go:47: [AliPay] 创建支付请求：订单号=3c146567-9f7e-40, 金额=14.46
+2026/03/17 23:17:48 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/17 23:26:52 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/17 23:26:54 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 23:26:54 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/17 23:26:54 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/17 23:26:54 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/17 23:26:54 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/17 23:26:54 main.go:37: server listening at [::]:8081
+2026/03/17 23:33:54 server.go:39: [OrderAdd] 开始处理订单请求...
+2026/03/17 23:33:54 server.go:59: [OrderAdd] 订单待支付: OrderCode=832acfa3-02d8-4b, Price=14.46
+2026/03/17 23:33:54 alipay.go:47: [AliPay] 创建支付请求：订单号=832acfa3-02d8-4b, 金额=14.46
+2026/03/17 23:33:54 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/17 23:34:03 server.go:39: [OrderAdd] 开始处理订单请求...
+2026/03/17 23:34:03 server.go:59: [OrderAdd] 订单待支付: OrderCode=e86df499-c0fb-46, Price=14.46
+2026/03/17 23:34:03 alipay.go:47: [AliPay] 创建支付请求：订单号=e86df499-c0fb-46, 金额=14.46
+2026/03/17 23:34:03 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/17 23:34:22 server.go:39: [OrderAdd] 开始处理订单请求...
+2026/03/17 23:34:22 server.go:59: [OrderAdd] 订单待支付: OrderCode=c53753d1-ada3-44, Price=14.46
+2026/03/17 23:34:22 alipay.go:47: [AliPay] 创建支付请求：订单号=c53753d1-ada3-44, 金额=14.46
+2026/03/17 23:34:22 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/17 23:34:23 server.go:39: [OrderAdd] 开始处理订单请求...
+2026/03/17 23:34:24 server.go:59: [OrderAdd] 订单待支付: OrderCode=58b405d8-e79d-4c, Price=14.46
+2026/03/17 23:34:24 alipay.go:47: [AliPay] 创建支付请求：订单号=58b405d8-e79d-4c, 金额=14.46
+2026/03/17 23:34:24 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/17 23:34:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:34:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:34:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:34:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:35:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:35:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:35:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:35:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:35:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:35:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:36:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:36:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:36:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:36:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:36:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:36:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:37:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:37:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:37:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:37:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:37:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:37:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:38:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:38:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:38:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:38:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:38:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:38:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:39:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:39:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:39:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:39:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:39:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:39:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:40:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:40:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:40:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:40:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:40:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:40:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:41:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:41:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:41:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:41:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:41:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:41:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:42:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:42:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:42:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:42:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:42:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:42:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:43:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:43:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:43:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:43:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:43:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:43:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:44:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:44:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:44:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:44:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:44:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/17 23:44:48 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/17 23:44:53 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/17 23:44:55 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/17 23:44:55 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/17 23:44:55 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/17 23:44:55 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/17 23:44:55 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/17 23:44:55 main.go:37: server listening at [::]:8081
+2026/03/17 23:45:00 server.go:40: [OrderAdd] 开始处理订单请求...
+2026/03/17 23:45:00 server.go:74: [OrderAdd] 订单待支付: OrderCode=784e0f01-6765-42, Price=14.46
+2026/03/17 23:45:00 alipay.go:47: [AliPay] 创建支付请求：订单号=784e0f01-6765-42, 金额=14.46
+2026/03/17 23:45:00 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 08:32:50 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 08:32:52 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 08:32:52 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 08:32:53 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 08:32:53 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 08:32:53 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=1, Consumers=0
+2026/03/18 08:32:53 main.go:37: server listening at [::]:8081
+2026/03/18 08:33:26 server.go:55: [下单成功] 订单号: a55653cc-8989-4e
+2026/03/18 08:33:26 alipay.go:47: [AliPay] 创建支付请求：订单号=a55653cc-8989-4e, 金额=14.46
+2026/03/18 08:33:26 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 08:37:55 server.go:55: [下单成功] 订单号: ddfe952e-05d6-4c
+2026/03/18 08:37:55 alipay.go:47: [AliPay] 创建支付请求：订单号=ddfe952e-05d6-4c, 金额=14.46
+2026/03/18 08:37:55 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 08:45:54 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 08:45:57 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 08:45:57 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 08:45:57 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 08:45:57 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 08:45:57 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=1
+2026/03/18 08:46:18 consulinit.go:68: Consul服务注册失败: Put "http://115.190.57.118:8500/v1/agent/service/register": dial tcp 115.190.57.118:8500: connectex: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
+2026/03/18 08:47:17 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 08:47:20 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 08:47:20 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 08:47:20 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 08:47:20 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 08:47:20 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=1
+2026/03/18 08:47:20 main.go:37: server listening at [::]:8081
+2026/03/18 08:47:28 server.go:55: [下单成功] 订单号: 40fc7f09-4d0b-4b
+2026/03/18 08:47:28 alipay.go:47: [AliPay] 创建支付请求：订单号=40fc7f09-4d0b-4b, 金额=14.46
+2026/03/18 08:47:28 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 08:52:00 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 08:52:10 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 08:52:20 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 08:52:30 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 08:52:40 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 08:52:47 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/18 08:54:26 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 08:54:28 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 08:54:28 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 08:54:28 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 08:54:28 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 08:54:29 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 08:54:29 main.go:37: server listening at [::]:8081
+2026/03/18 08:55:02 server.go:55: [下单成功] 订单号: 6fa1c439-dbf8-4a
+2026/03/18 08:55:02 alipay.go:47: [AliPay] 创建支付请求：订单号=6fa1c439-dbf8-4a, 金额=14.46
+2026/03/18 08:55:02 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 09:03:58 server.go:55: [下单成功] 订单号: 31553f40-0751-48
+2026/03/18 09:03:58 alipay.go:47: [AliPay] 创建支付请求：订单号=31553f40-0751-48, 金额=14.46
+2026/03/18 09:03:58 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 09:05:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:05:13 server.go:55: [下单成功] 订单号: 48630cf5-df74-4b
+2026/03/18 09:05:13 alipay.go:47: [AliPay] 创建支付请求：订单号=48630cf5-df74-4b, 金额=14.46
+2026/03/18 09:05:13 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 09:05:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:05:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:05:33 server.go:55: [下单成功] 订单号: aa528953-6014-40
+2026/03/18 09:05:33 alipay.go:47: [AliPay] 创建支付请求：订单号=aa528953-6014-40, 金额=14.46
+2026/03/18 09:05:33 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 09:05:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:05:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:05:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:06:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:06:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:06:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:06:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:06:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:06:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:07:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:07:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:07:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:07:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:07:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:07:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:08:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:08:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:08:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:08:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:08:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:08:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:09:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:09:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:09:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:09:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:09:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:09:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:10:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:10:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:10:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:10:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:10:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:10:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:11:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:11:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:11:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:11:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:11:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:11:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:12:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:12:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:12:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:12:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:12:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:12:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:13:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:13:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:13:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:13:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:13:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:13:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:14:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:14:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:14:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:14:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:14:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:14:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:15:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:15:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:15:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:15:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:15:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:15:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:16:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:16:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:16:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:16:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:16:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:16:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:17:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:17:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:17:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:17:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:17:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:17:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:18:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:18:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:18:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:18:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:18:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:18:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:19:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:19:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:19:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:19:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:19:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:19:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:20:09 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:20:19 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:20:29 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:20:39 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:20:49 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:20:59 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 09:21:06 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/18 09:21:08 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 09:21:10 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 09:21:10 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 09:21:10 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 09:21:10 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 09:21:11 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 09:21:11 main.go:37: server listening at [::]:8081
+2026/03/18 09:33:46 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/18 09:33:49 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 09:33:52 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 09:33:52 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 09:33:52 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 09:33:52 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 09:33:52 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 09:33:52 main.go:37: server listening at [::]:8081
+2026/03/18 09:34:00 server.go:64: [下单成功] 订单号: 74c7b8ad-ff2c-41
+2026/03/18 09:34:00 alipay.go:47: [AliPay] 创建支付请求：订单号=74c7b8ad-ff2c-41, 金额=14.46
+2026/03/18 09:34:00 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 09:39:18 server.go:64: [下单成功] 订单号: 4b513d0f-7237-41
+2026/03/18 09:39:18 alipay.go:47: [AliPay] 创建支付请求：订单号=4b513d0f-7237-41, 金额=14.46
+2026/03/18 09:39:18 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 09:59:22 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 09:59:24 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 09:59:24 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 09:59:25 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 09:59:25 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 09:59:25 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=2, Consumers=0
+2026/03/18 09:59:25 main.go:37: server listening at [::]:8081
+2026/03/18 09:59:30 server.go:64: [下单成功] 订单号: 79ab2adb-b99b-42
+2026/03/18 09:59:30 alipay.go:47: [AliPay] 创建支付请求：订单号=79ab2adb-b99b-42, 金额=14.46
+2026/03/18 09:59:30 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 10:04:43 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 10:04:45 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:04:45 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 10:04:45 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 10:04:45 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 10:04:45 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=3, Consumers=0
+2026/03/18 10:04:45 main.go:37: server listening at [::]:8081
+2026/03/18 10:06:31 server.go:64: [下单成功] 订单号: 442f2a21-13af-40
+2026/03/18 10:06:31 alipay.go:47: [AliPay] 创建支付请求：订单号=442f2a21-13af-40, 金额=14.46
+2026/03/18 10:06:31 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 10:09:16 server.go:64: [下单成功] 订单号: c0596ad3-32b0-42
+2026/03/18 10:09:16 alipay.go:47: [AliPay] 创建支付请求：订单号=c0596ad3-32b0-42, 金额=14.46
+2026/03/18 10:09:16 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 10:26:52 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 10:26:54 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:26:54 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 10:26:55 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 10:26:55 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 10:26:55 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=5, Consumers=0
+2026/03/18 10:26:55 main.go:37: server listening at [::]:8081
+2026/03/18 10:28:10 server.go:64: [下单成功] 订单号: d2b7eed5-e365-41
+2026/03/18 10:28:10 alipay.go:47: [AliPay] 创建支付请求：订单号=d2b7eed5-e365-41, 金额=14.46
+2026/03/18 10:28:10 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 10:31:26 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 10:31:28 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:31:28 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 10:31:28 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 10:31:28 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 10:31:28 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=6, Consumers=0
+2026/03/18 10:31:29 main.go:37: server listening at [::]:8081
+2026/03/18 10:37:43 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 10:37:46 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:37:46 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 10:37:46 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 10:37:46 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 10:37:46 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=1
+2026/03/18 10:37:46 main.go:37: server listening at [::]:8081
+2026/03/18 10:38:03 server.go:64: [下单成功] 订单号: 952b032d-aac5-4c
+2026/03/18 10:38:03 alipay.go:47: [AliPay] 创建支付请求：订单号=952b032d-aac5-4c, 金额=14.46
+2026/03/18 10:38:03 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 10:41:20 server.go:64: [下单成功] 订单号: 25b3df9e-6e81-43
+2026/03/18 10:41:20 alipay.go:47: [AliPay] 创建支付请求：订单号=25b3df9e-6e81-43, 金额=14.46
+2026/03/18 10:41:20 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 10:41:56 server.go:64: [下单成功] 订单号: 601817e9-891a-45
+2026/03/18 10:41:56 alipay.go:47: [AliPay] 创建支付请求：订单号=601817e9-891a-45, 金额=144.60
+2026/03/18 10:41:56 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 10:53:02 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 10:53:05 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:53:05 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 10:53:05 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 10:53:05 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 10:53:05 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=1
+2026/03/18 10:53:05 main.go:37: server listening at [::]:8081
+2026/03/18 10:53:10 server.go:54: [下单成功] 订单号: 5003e85b-c046-4f
+2026/03/18 10:53:10 alipay.go:47: [AliPay] 创建支付请求：订单号=5003e85b-c046-4f, 金额=144.60
+2026/03/18 10:53:10 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 10:54:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:56:13 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 10:56:15 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 10:56:15 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 10:56:16 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 10:56:16 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 10:56:16 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=2
+2026/03/18 10:56:16 main.go:37: server listening at [::]:8081
+2026/03/18 10:56:37 server.go:64: [下单成功] 订单号: 435a943f-045a-48
+2026/03/18 10:56:37 alipay.go:47: [AliPay] 创建支付请求：订单号=435a943f-045a-48, 金额=144.60
+2026/03/18 10:56:37 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 10:57:06 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:57:07 server.go:64: [下单成功] 订单号: 32bc146f-15c6-40
+2026/03/18 10:57:07 alipay.go:47: [AliPay] 创建支付请求：订单号=32bc146f-15c6-40, 金额=144.60
+2026/03/18 10:57:07 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 10:57:16 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:57:26 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:57:36 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:57:46 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:57:56 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:58:06 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:58:16 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:58:26 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:58:36 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:58:46 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:58:56 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:59:06 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:59:16 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:59:26 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:59:36 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:59:46 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 10:59:56 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:00:06 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:00:16 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:00:26 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:00:36 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:00:46 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:00:56 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:01:06 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:01:16 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:01:26 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:01:36 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:01:44 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/18 11:02:04 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 11:02:06 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:02:06 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:02:06 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:02:06 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:02:06 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=1
+2026/03/18 11:02:06 main.go:37: server listening at [::]:8081
+2026/03/18 11:02:12 server.go:54: [下单成功] 订单号: 28ace870-86ce-44
+2026/03/18 11:02:12 alipay.go:47: [AliPay] 创建支付请求：订单号=28ace870-86ce-44, 金额=144.60
+2026/03/18 11:02:12 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 11:02:24 server.go:54: [下单成功] 订单号: d781931b-a782-4a
+2026/03/18 11:02:24 alipay.go:47: [AliPay] 创建支付请求：订单号=d781931b-a782-4a, 金额=144.60
+2026/03/18 11:02:24 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 11:02:29 server.go:54: [下单成功] 订单号: 646f7473-a7bc-4d
+2026/03/18 11:02:29 alipay.go:47: [AliPay] 创建支付请求：订单号=646f7473-a7bc-4d, 金额=144.60
+2026/03/18 11:02:29 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 11:17:12 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 11:17:14 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:17:14 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:17:14 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:17:14 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:17:14 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 11:17:14 main.go:37: server listening at [::]:8081
+2026/03/18 11:18:18 producer.go:24: [入队成功] 订单号: 9fbdcd4f-83fb-46
+2026/03/18 11:18:18 server.go:63: [下单成功] 订单号: 9fbdcd4f-83fb-46
+2026/03/18 11:18:18 alipay.go:47: [AliPay] 创建支付请求：订单号=9fbdcd4f-83fb-46, 金额=144.60
+2026/03/18 11:18:18 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 11:18:42 producer.go:24: [入队成功] 订单号: a67074c3-a7b0-4a
+2026/03/18 11:18:42 server.go:63: [下单成功] 订单号: a67074c3-a7b0-4a
+2026/03/18 11:18:42 alipay.go:47: [AliPay] 创建支付请求：订单号=a67074c3-a7b0-4a, 金额=144.60
+2026/03/18 11:18:42 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 11:18:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:18:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:19:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:19:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:19:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:19:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:19:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:19:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:20:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:20:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:20:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:20:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:20:39 producer.go:24: [入队成功] 订单号: 36025187-f81f-44
+2026/03/18 11:20:39 server.go:63: [下单成功] 订单号: 36025187-f81f-44
+2026/03/18 11:20:39 alipay.go:47: [AliPay] 创建支付请求：订单号=36025187-f81f-44, 金额=144.60
+2026/03/18 11:20:39 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 11:20:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:20:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:21:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:21:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:21:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:21:49 producer.go:24: [入队成功] 订单号: 0da70ade-2a1a-45
+2026/03/18 11:21:49 server.go:63: [下单成功] 订单号: 0da70ade-2a1a-45
+2026/03/18 11:21:49 alipay.go:47: [AliPay] 创建支付请求：订单号=0da70ade-2a1a-45, 金额=144.60
+2026/03/18 11:21:49 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 11:21:56 producer.go:24: [入队成功] 订单号: f4132350-675c-46
+2026/03/18 11:21:56 server.go:63: [下单成功] 订单号: f4132350-675c-46
+2026/03/18 11:21:56 alipay.go:47: [AliPay] 创建支付请求：订单号=f4132350-675c-46, 金额=144.60
+2026/03/18 11:21:56 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 11:23:10 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/18 11:23:14 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 11:23:16 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:23:16 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:23:16 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:23:16 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:23:16 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=1
+2026/03/18 11:23:16 main.go:37: server listening at [::]:8081
+2026/03/18 11:23:28 server.go:56: [下单成功] 订单号: 868c488a-0862-4e
+2026/03/18 11:23:28 alipay.go:47: [AliPay] 创建支付请求：订单号=868c488a-0862-4e, 金额=144.60
+2026/03/18 11:23:28 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 11:30:12 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/18 11:30:21 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 11:30:23 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:30:23 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:30:23 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:30:23 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:30:24 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 11:30:24 main.go:37: server listening at [::]:8081
+2026/03/18 11:30:32 server.go:56: [下单成功] 订单号: 9157a7d5-b9a1-4b
+2026/03/18 11:30:32 alipay.go:47: [AliPay] 创建支付请求：订单号=9157a7d5-b9a1-4b, 金额=144.60
+2026/03/18 11:30:32 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 11:38:47 server.go:56: [下单成功] 订单号: 1d265257-b28b-4b
+2026/03/18 11:38:47 alipay.go:47: [AliPay] 创建支付请求：订单号=1d265257-b28b-4b, 金额=144.60
+2026/03/18 11:38:47 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 11:39:03 server.go:56: [下单成功] 订单号: 21419f05-6f1c-46
+2026/03/18 11:39:03 alipay.go:47: [AliPay] 创建支付请求：订单号=21419f05-6f1c-46, 金额=144.60
+2026/03/18 11:39:03 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 11:39:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:39:11 server.go:56: [下单成功] 订单号: ae3e92ed-7a8f-4f
+2026/03/18 11:39:11 alipay.go:47: [AliPay] 创建支付请求：订单号=ae3e92ed-7a8f-4f, 金额=144.60
+2026/03/18 11:39:11 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 11:39:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:39:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:39:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:39:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:39:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:40:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:40:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:40:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:40:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:40:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:40:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:41:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:41:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:41:24 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:41:34 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:41:44 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:41:54 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:42:04 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:42:14 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 11:42:14 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/18 11:45:56 loginit.go:35: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 11:45:58 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:45:58 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:45:58 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:45:58 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:45:58 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=1, Consumers=0
+2026/03/18 11:45:59 main.go:37: server listening at [::]:8081
+2026/03/18 11:46:35 server.go:56: [下单成功] 订单号: 4b459a14-c449-4a
+2026/03/18 11:46:35 alipay.go:47: [AliPay] 创建支付请求：订单号=4b459a14-c449-4a, 金额=144.60
+2026/03/18 11:46:35 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 11:52:52 loginit.go:36: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 11:52:54 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 11:52:54 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 11:52:54 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 11:52:54 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 11:52:55 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=1
+2026/03/18 11:52:55 main.go:36: server listening at [::]:8081
+2026/03/18 12:00:11 consulinit.go:102: Consul TTL健康检查失败: Put "http://115.190.57.118:8500/v1/agent/check/update/service:user-service": read tcp 192.168.43.230:54259->115.190.57.118:8500: wsarecv: An established connection was aborted by the software in your host machine.
+2026/03/18 12:00:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:00:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:00:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:00:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:00:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:01:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:01:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:01:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:01:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:01:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:01:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:02:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:02:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:02:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:02:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:02:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:02:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:03:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:03:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:03:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:03:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:03:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:03:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:04:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:04:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:04:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:04:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:04:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:04:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:05:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:05:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:05:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:05:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:05:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:05:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:06:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:06:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:06:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:06:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:06:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:06:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:07:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:07:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:07:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:07:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:07:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:07:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:08:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:08:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:08:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:08:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:08:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:08:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:09:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:09:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:09:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:09:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:09:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:09:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:10:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:10:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:10:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:10:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:10:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:10:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:11:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:11:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:11:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:11:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:11:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:11:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:12:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:12:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:12:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:12:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:12:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:12:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:13:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:13:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:13:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:13:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:13:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:13:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:14:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:14:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:14:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:14:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:14:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:14:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:15:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:15:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:15:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:15:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:15:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:15:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:16:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:16:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:16:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:16:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:16:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:16:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:17:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:17:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:17:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:17:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:17:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:17:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:18:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:18:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:18:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:18:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:18:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:18:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:19:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:19:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:19:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:19:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:19:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:19:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:20:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:20:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:20:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:20:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:20:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:20:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:21:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:21:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:21:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:21:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:21:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:21:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:22:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:22:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:22:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:22:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:22:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:22:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:23:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:23:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:23:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:23:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:23:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:23:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:24:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:24:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:24:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:24:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:24:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:24:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:25:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:25:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:25:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:25:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:25:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:25:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:26:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:26:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:26:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:26:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:26:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:26:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:27:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:27:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:27:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:27:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:27:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:27:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:28:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:28:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:28:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:28:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:28:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:28:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:29:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:29:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:29:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:29:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:59:43 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:59:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 401 ()
+2026/03/18 12:59:55 consulinit.go:102: Consul TTL健康检查失败: Put "http://115.190.57.118:8500/v1/agent/check/update/service:user-service": dial tcp 115.190.57.118:8500: connectex: A socket operation was attempted to an unreachable network.
+2026/03/18 13:00:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 13:00:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 13:00:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 13:00:27 server.go:56: [下单成功] 订单号: e1954f36-8275-4f
+2026/03/18 13:00:27 alipay.go:47: [AliPay] 创建支付请求：订单号=e1954f36-8275-4f, 金额=144.60
+2026/03/18 13:00:27 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 13:00:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 13:00:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 13:00:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 13:01:05 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 13:01:15 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 13:01:25 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 13:01:35 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 13:01:45 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 13:01:55 consulinit.go:102: Consul TTL健康检查失败: Unexpected response code: 404 (Unknown check ID "service:user-service". Ensure that the check ID is passed, not the check name.)
+2026/03/18 13:01:59 consulinit.go:126: Consul服务注销失败: Unexpected response code: 404 (Unknown service ID "user-service". Ensure that the service ID is passed, not the service name.)
+2026/03/18 13:02:09 loginit.go:36: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 13:02:11 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 13:02:11 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 13:02:11 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 13:02:11 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 13:02:11 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 13:02:11 main.go:36: server listening at [::]:8081
+2026/03/18 13:02:31 server.go:56: [下单成功] 订单号: f326e324-f51e-45
+2026/03/18 13:02:31 alipay.go:47: [AliPay] 创建支付请求：订单号=f326e324-f51e-45, 金额=144.60
+2026/03/18 13:02:31 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 13:04:27 server.go:56: [下单成功] 订单号: 91ae21a9-96d3-40
+2026/03/18 13:04:27 alipay.go:47: [AliPay] 创建支付请求：订单号=91ae21a9-96d3-40, 金额=82.80
+2026/03/18 13:04:27 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 13:07:01 server.go:56: [下单成功] 订单号: 4279c7d8-a126-49
+2026/03/18 13:07:01 alipay.go:47: [AliPay] 创建支付请求：订单号=4279c7d8-a126-49, 金额=82.80
+2026/03/18 13:07:01 alipay.go:57: [AliPay] 支付URL生成成功
+2026/03/18 13:08:15 loginit.go:36: [LogInit] ✅ 日志系统初始化成功（同时输出到控制台和文件）
+2026/03/18 13:08:17 rabbitmq.go:15: [RabbitMQInit] 配置信息: Host=115.190.57.118, Port=5672, User=rabbitmq, VHost=yuhang
+2026/03/18 13:08:17 rabbitmq.go:27: [RabbitMQInit] 连接URL: amqp://rabbitmq:rabbitmq@115.190.57.118:5672/yuhang
+2026/03/18 13:08:17 rabbitmq.go:35: [RabbitMQInit] RabbitMQ连接成功
+2026/03/18 13:08:17 rabbitmq.go:43: [RabbitMQInit] RabbitMQ通道创建成功
+2026/03/18 13:08:17 rabbitmq.go:58: [RabbitMQInit] 队列声明成功: Name=order_queue, Messages=0, Consumers=0
+2026/03/18 13:08:18 main.go:36: server listening at [::]:8081
+2026/03/18 13:08:27 server.go:56: [下单成功] 订单号: 97f560a0-2d69-4f
+2026/03/18 13:08:27 alipay.go:47: [AliPay] 创建支付请求：订单号=97f560a0-2d69-4f, 金额=82.80
+2026/03/18 13:08:27 alipay.go:57: [AliPay] 支付URL生成成功
